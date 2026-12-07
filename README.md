@@ -20,3 +20,4 @@ Website for Chippewa LLC — Apple device management consulting.
 
 ## Booking
 Intro calls: https://calendly.com/chippewa/intro-call
+
