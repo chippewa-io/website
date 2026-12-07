@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chippewa — Apple Device Management, IT Automation &amp; AI Integrations</title>
+<meta name="description" content="Senior IT expertise without the full-time hire: Apple device management and security, IT automation and integrations, AI integrations with your existing systems, and IT systems administration.">
+<meta property="og:title" content="Chippewa — Get more done with the IT team you already have">
+<meta property="og:description" content="Apple device management and security, IT automation, AI integrations and systems administration for growing IT teams.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chippewa.io/">
+<link rel="canonical" href="https://chippewa.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1726'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EC%3C/text%3E%3Ccircle cx='48' cy='42' r='4' fill='%230B6767'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Chippewa LLC",
+  "url": "https://chippewa.io/",
+  "email": "tyler@chippewa.io",
+  "description": "Apple device management and security, IT automation and integrations, AI integrations and IT systems administration.",
+  "founder": {"@type": "Person", "name": "Tyler Cohoon", "sameAs": "https://www.linkedin.com/in/tylercohoon/"},
+  "areaServed": "Worldwide"
+}
+</script>
+<style>
+:root{
+  --ink:#0E1726; --ink-2:#3B4656; --muted:#4A5568; --faint:#6B7686;
+  --line:#E2E6EC; --bg:#F6F7F9; --card:#FFFFFF;
+  --accent:#0B6767; --accent-dark:#084C4C; --accent-soft:#E6F2F1;
+  --display:'Space Grotesk', system-ui, sans-serif;
+  --body:'IBM Plex Sans', system-ui, sans-serif;
+  --mono:'IBM Plex Mono', ui-monospace, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:var(--accent)} a:hover{color:var(--accent-dark)}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{scroll-margin-top:24px}
+.eyebrow{margin:0 0 12px;font-family:var(--mono);font-size:14px;letter-spacing:.04em;color:var(--accent);text-transform:uppercase}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;margin:0}
+h1{font-size:58px;line-height:1.05;letter-spacing:-.025em}
+h2{font-size:42px;line-height:1.1}
+h3{font-size:21px;font-weight:600;letter-spacing:-.01em}
+.lead{font-size:19px;color:var(--ink-2);max-width:720px;margin:16px 0 0}
+.section{padding:96px 0 24px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:10px;padding:15px 24px;font-size:17px;line-height:1.2}
+.btn-primary{background:var(--accent);color:#fff} .btn-primary:hover{background:var(--accent-dark);color:#fff}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #C9D0DA;padding:14px 23px} .btn-ghost:hover{color:var(--ink);border-color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
+.muted{color:var(--muted)}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(420px,1fr))}
+ul.ticks{list-style:none;padding:0;margin:16px 0 0}
+ul.ticks li{position:relative;padding-left:26px;margin:0 0 8px;color:var(--ink-2);font-size:16px}
+ul.ticks li::before{content:"";position:absolute;left:2px;top:8px;width:12px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+
+/* Nav */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top nav{max-width:1180px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:var(--display);font-weight:700;font-size:22px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--accent)}
+.navlinks{display:flex;flex-wrap:wrap;align-items:center;gap:26px;font-size:15px;font-weight:500}
+.navlinks a{color:var(--ink-2);text-decoration:none} .navlinks a:hover{color:var(--ink)}
+.navlinks a.btn{color:#fff;padding:11px 18px;font-size:15px}
+
+/* Hero */
+.hero{background:#fff;border-bottom:1px solid var(--line)}
+.hero .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-wrap:wrap;align-items:center;gap:56px}
+.hero-copy{flex:1 1 540px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero-copy .lead{margin:0;font-size:20px;max-width:580px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.reassure{font-size:14px;color:var(--faint);margin:0}
+.term{flex:1 1 400px;min-width:0;background:var(--ink);border-radius:16px;padding:28px 30px;font-family:var(--mono);font-size:15px;line-height:1.9;color:#C9D3E0}
+.term .bar{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.term .dots{display:flex;gap:8px}
+.term .screen{min-height:350px;white-space:pre}
+@keyframes blink{50%{opacity:0}}
+.cursor{animation:blink 1.1s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+.term .dim{color:#7F8DA3}
+.term .ai{color:#E8C27A}
+.term .dots span{width:12px;height:12px;border-radius:6px;background:#3A4658}
+.term .p{color:#6FD0C6} .term .c{color:#fff} .term .ok{color:#9BE09B} .term .gap{margin-top:10px}
+.cursor{display:inline-block;width:9px;height:18px;background:#C9D3E0;vertical-align:middle}
+
+/* Proof strip */
+.proof{border-bottom:1px solid var(--line)}
+.proof .wrap{padding-top:36px;padding-bottom:36px}
+.proof-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px 40px}
+.proof-grid p{margin:0}
+.proof-grid .k{font-family:var(--display);font-weight:600;font-size:19px}
+.proof-grid .v{color:var(--muted);font-size:15px;margin-top:2px}
+.tools{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.tools .label{font-family:var(--mono);font-size:13px;color:var(--faint);margin-right:6px}
+.chip{font-size:14px;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+
+/* Services */
+.svc{display:flex;flex-direction:column}
+.svc .num{font-family:var(--mono);font-size:13px;color:var(--faint);margin:0 0 10px}
+.svc h3{font-size:24px}
+.svc p.desc{margin:10px 0 0;color:var(--muted);font-size:16px}
+.svc.featured{border:2px solid var(--accent);padding:27px}
+.tag{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.04em;background:var(--accent-soft);color:var(--accent-dark);border-radius:6px;padding:3px 8px;margin-bottom:12px;align-self:flex-start}
+
+/* Steps */
+.steps{counter-reset:step}
+.step .n{font-family:var(--display);font-weight:700;font-size:15px;color:#fff;background:var(--accent);width:34px;height:34px;border-radius:17px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.step p{margin:8px 0 0;color:var(--muted);font-size:16px}
+
+/* Pricing */
+.plan{display:flex;flex-direction:column;gap:10px;padding:32px}
+.plan.pop{border:2px solid var(--accent);padding:31px}
+.plan .name{font-family:var(--mono);font-size:14px;color:var(--muted);margin:0;text-transform:uppercase}
+.plan .price{font-family:var(--display);font-weight:700;font-size:46px;line-height:1;margin:4px 0 0}
+.plan .price span{font-size:18px;font-weight:500;color:var(--muted)}
+.plan .hours{font-weight:600;margin:0}
+.plan .fit{margin:0;color:var(--muted);font-size:16px}
+.fine{margin:20px 0 0;color:var(--muted);font-size:15px}
+.projects{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:28px}
+.prow{display:flex;flex-wrap:wrap;gap:6px 32px;padding:24px 30px;border-bottom:1px solid var(--line);align-items:baseline}
+.prow:last-child{border-bottom:0}
+.prow h3{flex:0 1 270px;font-size:20px}
+.prow p{flex:1 1 380px;margin:0;color:var(--muted);font-size:16px}
+.prow .from{flex:0 0 auto;font-family:var(--mono);font-size:15px;color:var(--ink)}
+
+/* Why */
+.why h3{font-size:20px}
+.why p{margin:8px 0 0;color:var(--muted);font-size:16px}
+
+/* About */
+.about{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.about .mono-badge{flex:0 0 160px;height:160px;border-radius:80px;background:var(--ink);color:#fff;font-family:var(--display);font-weight:700;font-size:56px;display:flex;align-items:center;justify-content:center;letter-spacing:-.02em}
+.about .copy{flex:1 1 520px;min-width:0}
+.about .copy p{color:var(--ink-2);font-size:18px;margin:16px 0 0}
+
+/* FAQ */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 24px;margin:0 0 12px}
+summary{cursor:pointer;list-style:none;padding:20px 32px 20px 0;font-family:var(--display);font-weight:600;font-size:19px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:16px;font-size:26px;color:var(--accent);font-weight:500}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 20px;color:var(--muted);font-size:16px}
+
+/* CTA + footer */
+.cta{background:var(--ink);color:#fff;margin-top:96px}
+.cta .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.cta p{color:#C9D3E0;font-size:19px;max-width:620px;margin:14px 0 0}
+.cta .actions{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.cta .btn-light{background:#fff;color:var(--ink)} .cta .btn-light:hover{background:#E6EBF1;color:var(--ink)}
+.cta a.mail{color:#C9D3E0;font-size:16px}
+footer{background:var(--ink);border-top:1px solid #263246;color:#9AA7BA;font-size:14px}
+footer .wrap{padding-top:24px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer p{margin:0} footer a{color:#C9D3E0}
+
+@media (max-width:700px){
+  h1{font-size:40px} h2{font-size:32px}
+  .section{padding:64px 0 16px}
+  .hero .wrap{padding-top:56px;padding-bottom:56px;gap:40px}
+  .navlinks{gap:16px}
+  .navlinks .hide-sm{display:none}
+  .term{font-size:11.5px;padding:22px 18px;white-space:nowrap;overflow-x:auto}
+  .term .screen{min-height:270px}
+  .g2{grid-template-columns:1fr}
+  .cta{margin-top:64px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+<nav aria-label="Main">
+<a class="logo" href="#top">Chippewa<span>.</span></a>
+<div class="navlinks">
+<a href="#services">Services</a>
+<a href="#how" class="hide-sm">How it works</a>
+<a href="#pricing">Pricing</a>
+<a href="#about" class="hide-sm">About</a>
+<a href="#faq" class="hide-sm">FAQ</a>
+<a class="btn btn-primary" href="https://calendly.com/chippewa/intro-call" target="_blank" rel="noopener">Book an intro call</a>
+</div>
+</nav>
+</header>
+
+<main>
+
+<!-- Hero -->
+<section id="top" class="hero">
+<div class="wrap">
+<div class="hero-copy">
+<p class="eyebrow">Apple · IT automation · AI integrations</p>
+<h1>Get more done with the IT team you already have.</h1>
+<p class="lead">Senior help with Apple device management, security, automation and AI, so your team spends less time on repetitive work and more time on what moves the business forward.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://calendly.com/chippewa/intro-call" target="_blank" rel="noopener">Book a free 30-minute call</a>
+<a class="btn btn-ghost" href="#services">See how I can help</a>
+</div>
+<p class="reassure">I work behind the scenes with your IT team, never as a replacement for it · Monthly plans or one-off projects</p>
+</div>
+<div class="term" role="img" aria-label="A terminal session saying hello and confirming a Mac is encrypted and up to date">
+<div class="bar" aria-hidden="true"><span class="dots"><span></span><span></span><span></span></span></div>
+<div class="screen" id="term-screen" aria-hidden="true">
+<div><span class="p">it@mac ~ %</span> <span class="c">echo 'Hello, World!'</span></div>
+<div>Hello, World!</div>
+<div class="gap"><span class="p">it@mac ~ %</span> <span class="c">date</span></div>
+<div id="term-date">Mon Dec  7 09:00:00 EST 2026</div>
+<div class="gap"><span class="p">it@mac ~ %</span> <span class="c">fdesetup status</span></div>
+<div>FileVault is On.</div>
+<div class="gap"><span class="p">it@mac ~ %</span> <span class="c">softwareupdate --list</span></div>
+<div>Software Update Tool</div>
+<div>Finding available software</div>
+<div class="ok">No new software available.</div>
+<div class="gap"><span class="p">it@mac ~ %</span> <span class="c">say "Let's get to work"</span></div>
+<div class="gap"><span class="p">it@mac ~ %</span> <span class="cursor"></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Proof -->
+<section class="proof" aria-label="Background">
+<div class="wrap">
+<div class="proof-grid">
+<div><p class="k">Nearly 5 years at Jamf</p><p class="v">Thousands of cases solved for organizations of every size, up to the most complex escalations</p></div>
+<div><p class="k">Jamf Certified Expert</p><p class="v">Jamf's expert-level administrator certification (Jamf 400)</p></div>
+<div><p class="k">An engineer's toolkit</p><p class="v">Python, shell, APIs and automation, not just clicking through consoles</p></div>
+<div><p class="k">Security-first</p><p class="v">Least-privilege access, tested changes and full documentation</p></div>
+</div>
+</div>
+</section>
+
+<!-- Services -->
+<section id="services" class="section">
+<div class="wrap">
+<p class="eyebrow">Services</p>
+<h2>Four ways I help IT teams move faster.</h2>
+<p class="lead">Start with one, or combine them in a monthly plan. You work directly with me, from the first call to the finished work.</p>
+<div class="grid g2" style="margin-top:44px">
+
+<div class="card svc featured">
+<span class="tag">Core expertise</span>
+<p class="num">01</p>
+<h3>Apple device management &amp; security</h3>
+<p class="desc">Macs, iPhones and iPads that set themselves up, stay patched and pass audits, without your team chasing them.</p>
+<ul class="ticks">
+<li>Jamf Pro administration, cleanup and rebuilds</li>
+<li>Zero-touch enrollment with Apple Business Manager</li>
+<li>Automated OS and app updates that don't disrupt users</li>
+<li>Security baselines, FileVault and compliance evidence</li>
+<li>Modern sign-in that ties devices to your identity provider</li>
+</ul>
+</div>
+
+<div class="card svc">
+<p class="num">02</p>
+<h3>IT automation &amp; integrations</h3>
+<p class="desc">Stop doing the same task by hand every week. I connect your tools so routine work happens on its own.</p>
+<ul class="ticks">
+<li>Automated onboarding and offboarding across your apps</li>
+<li>Integrations between identity, HR, ticketing and chat tools</li>
+<li>Python and shell scripting, APIs and webhooks</li>
+<li>Reports and alerts that land where your team already works</li>
+</ul>
+</div>
+
+<div class="card svc">
+<p class="num">03</p>
+<h3>AI integrations</h3>
+<p class="desc">Practical AI that works with your real systems, so your team can ask plain-English questions and get answers from live data.</p>
+<ul class="ticks">
+<li>Connect AI assistants securely to your tools and data</li>
+<li>Guardrails that fit each use, from view-only to approved actions</li>
+<li>AI-assisted workflows for routine IT requests</li>
+<li>Guidance on using AI safely with company data</li>
+</ul>
+</div>
+
+<div class="card svc">
+<p class="num">04</p>
+<h3>IT systems administration</h3>
+<p class="desc">Senior hands for the projects and day-to-day work that keep your IT environment running smoothly.</p>
+<ul class="ticks">
+<li>Identity, access and single sign-on</li>
+<li>Administration of the SaaS tools your team runs on</li>
+<li>Interim coverage when an admin leaves or is out</li>
+<li>Documentation and runbooks your team can rely on</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Problems -->
+<section id="problems" class="section">
+<div class="wrap">
+<p class="eyebrow">Where I help</p>
+<h2>Sound familiar?</h2>
+<div class="grid g3" style="margin-top:40px">
+<div class="card"><h3>"Our admin just left."</h3><p class="muted" style="margin:8px 0 0;font-size:16px">I step in quickly, keep everything patched and running, and stay as long as you need or hand off cleanly to your next hire.</p></div>
+<div class="card"><h3>"Onboarding touches ten different systems."</h3><p class="muted" style="margin:8px 0 0;font-size:16px">I automate it, so new hires get their accounts, apps and a ready-to-use device on day one, and leavers lose access the moment they go.</p></div>
+<div class="card"><h3>"We want to use AI, but safely."</h3><p class="muted" style="margin:8px 0 0;font-size:16px">I connect AI to your systems with clear guardrails, starting small so your team can build trust before you expand.</p></div>
+<div class="card"><h3>"We have an audit coming."</h3><p class="muted" style="margin:8px 0 0;font-size:16px">I apply a security baseline, enforce encryption and updates, and produce the evidence your auditors ask for.</p></div>
+<div class="card"><h3>"Our setup has grown messy."</h3><p class="muted" style="margin:8px 0 0;font-size:16px">Years of policies, scripts and integrations nobody fully understands. I clean it up, simplify it and document it.</p></div>
+<div class="card"><h3>"We're a Windows shop with more Macs every year."</h3><p class="muted" style="margin:8px 0 0;font-size:16px">I add Apple depth to your team and fit Macs, iPhones and iPads into the tools and processes you already use.</p></div>
+</div>
+</div>
+</section>
+
+<!-- How it works -->
+<section id="how" class="section">
+<div class="wrap">
+<p class="eyebrow">How it works</p>
+<h2>From first call to finished work.</h2>
+<div class="grid g3 steps" style="margin-top:40px">
+<div class="card step"><div class="n">1</div><h3>Intro call</h3><p>A free 30-minute conversation about your environment, what's working and what isn't. No sales pitch.</p></div>
+<div class="card step"><div class="n">2</div><h3>Clear proposal</h3><p>A written scope with a fixed price or monthly plan, so you know exactly what you'll get and what it costs.</p></div>
+<div class="card step"><div class="n">3</div><h3>Delivery you can see</h3><p>Changes tested before they reach users, written updates as work is done, and documentation you keep.</p></div>
+</div>
+</div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing" class="section">
+<div class="wrap">
+<p class="eyebrow">Pricing</p>
+<h2>Monthly plans or fixed-price projects.</h2>
+<p class="lead">Plan hours cover any of the four services, so you can shift from device management to automation or AI as your needs change.</p>
+<div class="grid g3" style="margin-top:44px">
+<div class="card plan">
+<p class="name">Essentials</p>
+<p class="price">$2,025<span>/month</span></p>
+<p class="hours">15 hours per month · $135/hr</p>
+<p class="fit">For teams up to about 250 devices that need a reliable senior expert alongside their help desk.</p>
+</div>
+<div class="card plan pop">
+<p class="name">Growth</p>
+<p class="price">$3,250<span>/month</span></p>
+<p class="hours">25 hours per month · $130/hr</p>
+<p class="fit">For teams of 250–500 devices, with room for automation and integration work each month.</p>
+</div>
+<div class="card plan">
+<p class="name">Embedded</p>
+<p class="price">$5,000<span>/month</span></p>
+<p class="hours">40 hours per month · $125/hr</p>
+<p class="fit">For larger IT teams that want ongoing senior engineering: automation, security, AI and escalations.</p>
+</div>
+</div>
+<p class="fine">Every plan includes a monthly report on work done, hours used and recommendations · Billed monthly in advance · Extra hours $150/hr · Three-month minimum, then month-to-month with 30 days' notice</p>
+
+<div class="projects">
+<div class="prow"><h3>Health Check &amp; Roadmap</h3><p>A review of your Apple management, security and automation against today's best practices, with a written report and a prioritized roadmap of what to do next.</p><span class="from">from $1,500</span></div>
+<div class="prow"><h3>Security Baseline</h3><p>Hardening, update enforcement and compliance reporting for audits or cyber insurance.</p><span class="from">from $3,000</span></div>
+<div class="prow"><h3>Automation Project</h3><p>One high-impact workflow automated end to end, such as onboarding, offboarding or reporting.</p><span class="from">from $3,000</span></div>
+<div class="prow"><h3>Jamf Build or Rebuild</h3><p>A new Jamf Pro setup, or an existing one restructured, fully documented for your team.</p><span class="from">from $4,000</span></div>
+<div class="prow"><h3>AI Integration Pilot</h3><p>A secure AI connection to one of your systems, tested with your team on real questions.</p><span class="from">from $5,000</span></div>
+<div class="prow"><h3>Migration</h3><p>A planned move between platforms or workflows, such as a new device management or identity setup.</p><span class="from">from $5,000</span></div>
+</div>
+<p class="fine">Not sure where to start? The Health Check &amp; Roadmap is a low-commitment first step, and the intro call is always free.</p>
+</div>
+</section>
+
+<!-- Why -->
+<section id="why" class="section">
+<div class="wrap">
+<p class="eyebrow">Why Chippewa</p>
+<h2>What clients value most.</h2>
+<div class="grid g3 why" style="margin-top:40px">
+<div class="card"><h3>Fast, careful work</h3><p>Quick turnaround without cutting corners. Attention to detail is how problems stay fixed.</p></div>
+<div class="card"><h3>Clear communication</h3><p>You always know what's being done, why, and what's next, in plain language.</p></div>
+<div class="card"><h3>Care for your business</h3><p>I treat your environment and your users as if they were my own.</p></div>
+<div class="card"><h3>Senior from day one</h3><p>You work directly with me. No account managers and no handing your work to a junior team.</p></div>
+<div class="card"><h3>Changes without disruption</h3><p>Changes are tested on a small group first, then rolled out outside your business hours.</p></div>
+<div class="card"><h3>Built to hand over</h3><p>Everything I build is documented, so your team understands it and is never dependent on one person.</p></div>
+</div>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+<div class="wrap about">
+<div class="mono-badge" aria-hidden="true">TC</div>
+<div class="copy">
+<p class="eyebrow">About</p>
+<h2>Hi, I'm Tyler.</h2>
+<p>I spent nearly five years at Jamf, first in technical support and later as a software engineer in test. Support taught me how to solve problems I didn't understand at first. Engineering taught me to automate anything I'd otherwise do twice.</p>
+<p>Today I bring both to IT teams through Chippewa: keeping Apple fleets secure and well run, connecting the tools teams depend on, and helping them put AI to work in ways that are practical and safe.</p>
+<p><a href="https://www.linkedin.com/in/tylercohoon/" target="_blank" rel="noopener">Connect with me on LinkedIn</a></p>
+</div>
+</div>
+</section>
+
+<!-- How we work -->
+<section id="working" class="section">
+<div class="wrap">
+<p class="eyebrow">Working together</p>
+<h2>Clear, predictable and documented.</h2>
+<div class="grid g3" style="margin-top:40px">
+<div><h3>Live on weekdays</h3><p class="muted" style="margin:6px 0 0;font-size:16px"><span id="live-hours">Three hours each weekday that overlap your working day, wherever you are</span> for calls and working sessions. You'll see exact open times when you book.</p></div>
+<div><h3>One request channel</h3><p class="muted" style="margin:6px 0 0;font-size:16px">Requests go through your ticket queue or a shared Slack or Teams channel, so nothing gets lost.</p></div>
+<div><h3>Secure access</h3><p class="muted" style="margin:6px 0 0;font-size:16px">My own named accounts with MFA and only the permissions the work needs. Never a shared admin login.</p></div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section">
+<div class="wrap" style="max-width:860px">
+<p class="eyebrow">FAQ</p>
+<h2 style="margin-bottom:32px">Common questions.</h2>
+<details><summary>Do you replace our IT team?</summary><p>No. I extend it. I work behind the scenes with your IT team, not directly with your end users. Your help desk stays their first stop, and I handle the specialist work: device management, automation, integrations and AI.</p></details>
+<details><summary>Do you only work with Apple?</summary><p>Apple is my deepest expertise, but much of my work is platform-neutral: identity and single sign-on, SaaS administration, scripting, integrations and AI. I'm happy to work in Microsoft- and Google-centric environments.</p></details>
+<details><summary>Is connecting AI to our systems safe?</summary><p>It can be, when it's done carefully. I give AI access only to the data and actions you approve, use dedicated credentials with the minimum permissions needed, add approval steps for anything that makes changes, and test with your team before rolling out more widely.</p></details>
+<details><summary>What does an AI integration actually look like?</summary><p>It connects an AI assistant your team already uses to your own systems. Someone can ask "Which laptops are behind on security updates?" or "Has the new hire's account been set up?" and get an answer from live data in seconds, instead of digging through several consoles. Where it makes sense, the assistant can also carry out approved tasks.</p></details>
+<details><summary>Can you help us decide what to focus on next?</summary><p>Yes. I can review where you are today, recommend improvements based on current best practices, and help you plan the next steps for your devices, security, automation and AI, whether or not I do the work myself.</p></details>
+<details><summary>Can we start with a one-off project?</summary><p>Yes. Many clients start with a Health Check &amp; Roadmap or a single automation, then move to a monthly plan once they've seen the results.</p></details>
+<details><summary>Which time zones do you cover?</summary><p>I work with teams across the Americas, Europe and Asia-Pacific. I'm available live every weekday during your working hours<span id="live-hours-faq"></span>, and other times can be arranged. Planned changes run outside your business hours, so your users aren't disrupted.</p></details>
+</div>
+</section>
+
+</main>
+
+<!-- CTA -->
+<section id="contact" class="cta">
+<div class="wrap">
+<div style="flex:1 1 520px;min-width:0">
+<h2>Let's see where I can help.</h2>
+<p>Book a free 30-minute intro call. We'll talk about your environment, your priorities, and whether a monthly plan or a project fits best.</p>
+</div>
+<div class="actions">
+<a class="btn btn-light" href="https://calendly.com/chippewa/intro-call" target="_blank" rel="noopener">Book an intro call</a>
+<a class="mail" href="mailto:tyler@chippewa.io">tyler@chippewa.io</a>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<p>© 2026 Chippewa LLC · <a href="mailto:tyler@chippewa.io">tyler@chippewa.io</a> · <a href="https://www.linkedin.com/in/tylercohoon/" target="_blank" rel="noopener">LinkedIn</a></p>
+<p>Apple, Jamf and other product names are trademarks of their respective owners. Chippewa is independent and not affiliated with them.</p>
+</div>
+</footer>
+
+<script>
+/* Live hours, defined in Thailand time (UTC+7, no daylight saving).
+   Each visitor sees the window that best overlaps their own working day,
+   trimmed to 7am-7pm their time. */
+(function () {
+  var TH_OFFSET = 7;                   // Thailand is always UTC+7
+  var WINDOWS = [[20, 24], [7, 17]];   // [start, end] hours in Thailand time
+  var DAY_START = 7, DAY_END = 19;     // visitor's reasonable working day
+  var h12 = true;                      // follow the visitor's 12- or 24-hour preference, in English
+  try { h12 = /h1[12]/.test(new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hourCycle || 'h12'); } catch (e) {}
+  function at(thHour) {
+    var now = new Date();
+    return new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), Math.floor(thHour) - TH_OFFSET, Math.round((thHour % 1) * 60)));
+  }
+  function fmt(d) {
+    var o = { hour: 'numeric', hour12: h12 };
+    if (d.getMinutes() || !h12) o.minute = '2-digit';
+    return d.toLocaleTimeString('en-US', o);
+  }
+  try {
+    var found = [];
+    WINDOWS.forEach(function (w) {
+      var a = at(w[0]);
+      var s = a.getHours() + a.getMinutes() / 60;      // local start hour
+      var e = s + (w[1] - w[0]);                       // local end hour (may pass 24)
+      [0, -24, 24].forEach(function (shift) {          // handle windows crossing midnight
+        var cs = Math.max(s + shift, DAY_START), ce = Math.min(e + shift, DAY_END);
+        if (ce - cs <= 0) return;
+        found.push({ len: ce - cs, start: cs,
+                     from: new Date(a.getTime() + (cs - (s + shift)) * 3600000),
+                     to: new Date(a.getTime() + (ce - (s + shift)) * 3600000) });
+      });
+    });
+    if (!found.length) return;
+    var show = found.filter(function (f) { return f.len >= 2; });
+    if (!show.length) show = [found.sort(function (x, y) { return y.len - x.len; })[0]];
+    show.sort(function (x, y) { return x.start - y.start; });
+    var tz = '';
+    new Intl.DateTimeFormat('en-US', { timeZoneName: 'short' }).formatToParts(show[0].from)
+      .forEach(function (p) { if (p.type === 'timeZoneName') tz = p.value; });
+    var text = show.map(function (f) { return fmt(f.from) + '\u2013' + fmt(f.to); }).join(' and ')
+               + ' your time' + (tz ? ' (' + tz + ')' : '');
+    var el = document.getElementById('live-hours');
+    if (el) el.textContent = text;
+    var faq = document.getElementById('live-hours-faq');
+    if (faq) faq.textContent = ', currently ' + text;
+  } catch (e) { /* keep the fallback text */ }
+})();
+</script>
+<script>
+/* Hero terminal: a short, real macOS session typed out once on load.
+   `date` shows the visitor's actual local time, formatted like macOS. */
+(function () {
+  var screen = document.getElementById('term-screen');
+  if (!screen) return;
+  function macDate() {
+    var d = new Date(), o = {};
+    new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric', hour: '2-digit',
+      minute: '2-digit', second: '2-digit', hour12: false, timeZoneName: 'short', year: 'numeric' })
+      .formatToParts(d).forEach(function (p) { o[p.type] = p.value; });
+    var day = (o.day.length < 2 ? ' ' : '') + o.day, hr = o.hour === '24' ? '00' : o.hour;
+    return o.weekday + ' ' + o.month + ' ' + day + ' ' + hr + ':' + o.minute + ':' + o.second + ' ' + o.timeZoneName + ' ' + o.year;
+  }
+  var STEPS = [
+    ['cmd', "echo 'Hello, World!'"], ['out', 'Hello, World!'],
+    ['cmd', 'date'], ['out', macDate()],
+    ['cmd', 'fdesetup status'], ['out', 'FileVault is On.'],
+    ['cmd', 'softwareupdate --list'], ['out', 'Software Update Tool'], ['out', 'Finding available software'], ['ok', 'No new software available.'],
+    ['cmd', 'say "Let\'s get to work"'],
+    ['end']
+  ];
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var dateEl = document.getElementById('term-date');
+  if (reduce) { if (dateEl) dateEl.textContent = macDate(); return; }
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  function line(cls) { var d = document.createElement('div'); if (cls) d.className = cls; screen.appendChild(d); return d; }
+  function prompt(first) {
+    var d = line(first ? '' : 'gap'), p = document.createElement('span'), c = document.createElement('span');
+    p.className = 'p'; p.textContent = 'it@mac ~ % '; c.className = 'c'; d.appendChild(p); d.appendChild(c);
+    var cur = document.createElement('span'); cur.className = 'cursor'; d.appendChild(cur);
+    return { cmd: c, cursor: cur };
+  }
+  function type(el, text) {
+    var i = 0;
+    return new Promise(function (r) {
+      (function tick() { el.textContent = text.slice(0, ++i); if (i < text.length) setTimeout(tick, 35 + Math.random() * 55); else r(); })();
+    });
+  }
+  (async function () {
+    screen.innerHTML = '';
+    var first = true;
+    for (var k = 0; k < STEPS.length; k++) {
+      var kind = STEPS[k][0], text = STEPS[k][1];
+      if (kind === 'cmd' || kind === 'end') {
+        var pr = prompt(first); first = false;
+        if (kind === 'end') return;
+        await wait(500); await type(pr.cmd, text); await wait(300);
+        pr.cursor.remove();
+      } else {
+        line(kind === 'ok' ? 'ok' : '').textContent = text; await wait(180);
+      }
+    }
+  })();
+})();
+</script>
+</body>
+</html>

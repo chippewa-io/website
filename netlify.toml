@@ -1,0 +1,19 @@
+# Netlify configuration for chippewa.io
+[build]
+  publish = "."
+
+# Always serve the site on the bare domain
+[[redirects]]
+  from = "https://www.chippewa.io/*"
+  to = "https://chippewa.io/:splat"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
