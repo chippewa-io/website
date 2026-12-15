@@ -179,7 +179,8 @@ footer p{margin:0} footer a{color:#C9D3E0}
 .msg .note{margin:0;font-size:14px;color:var(--faint)}
 .msg .status{margin:0;font-size:16px}
 .msg .status.err{color:#A12A2A}
-.msg .done{flex:1 1 480px}
+.msg .done{flex:1 1 480px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:24px 26px}
+.msg [hidden]{display:none!important}
 .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 .cta .alt{color:#C9D3E0;font-size:16px}
 @media (max-width:700px){.msg form{grid-template-columns:1fr}}
@@ -629,14 +630,22 @@ footer p{margin:0} footer a{color:#C9D3E0}
     var btn = form.querySelector('button[type="submit"]');
     btn.disabled = true; btn.textContent = 'Sending...';
     status.className = 'status'; status.textContent = '';
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
     fetch('/', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(new FormData(form)).toString()
+      body: new URLSearchParams(new FormData(form)).toString(),
+      signal: ctrl ? ctrl.signal : undefined
     }).then(function (res) {
+      if (timer) clearTimeout(timer);
       if (!res.ok) throw new Error(res.status);
-      form.hidden = true; done.hidden = false; done.focus();
+      form.hidden = true; form.style.display = 'none';
+      done.hidden = false; done.style.display = 'block';
+      done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      done.focus({ preventScroll: true });
     }).catch(function () {
+      if (timer) clearTimeout(timer);
       btn.disabled = false; btn.textContent = 'Send message';
       status.className = 'status err';
       status.textContent = "Sorry, that didn't go through. Please try again, or email me at tyler@chippewa.io.";
