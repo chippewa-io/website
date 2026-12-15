@@ -48,7 +48,10 @@ h1{font-size:58px;line-height:1.05;letter-spacing:-.025em}
 h2{font-size:42px;line-height:1.1}
 h3{font-size:21px;font-weight:600;letter-spacing:-.01em}
 .lead{font-size:19px;color:var(--ink-2);max-width:720px;margin:16px 0 0}
-.section{padding:96px 0 24px}
+.section{padding:88px 0}
+/* Alternating section backgrounds: white bands between the light gray ones */
+.section.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band .card,.band .projects,.band details{background:var(--bg)}
 .btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:10px;padding:15px 24px;font-size:17px;line-height:1.2}
 .btn-primary{background:var(--accent);color:#fff} .btn-primary:hover{background:var(--accent-dark);color:#fff}
 .btn-ghost{background:#fff;color:var(--ink);border:1px solid #C9D0DA;padding:14px 23px} .btn-ghost:hover{color:var(--ink);border-color:var(--ink)}
@@ -149,7 +152,7 @@ details[open] summary::after{content:"–"}
 details p{margin:0 0 20px;color:var(--muted);font-size:16px}
 
 /* CTA + footer */
-.cta{background:var(--ink);color:#fff;margin-top:96px}
+.cta{background:var(--ink);color:#fff}
 .cta .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
 .cta p{color:#C9D3E0;font-size:19px;max-width:620px;margin:14px 0 0}
 .cta .actions{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
@@ -159,16 +162,37 @@ footer{background:var(--ink);border-top:1px solid #263246;color:#9AA7BA;font-siz
 footer .wrap{padding-top:24px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
 footer p{margin:0} footer a{color:#C9D3E0}
 
+/* Message form */
+.msg{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.msg .intro{flex:1 1 320px;min-width:0}
+.msg .intro p{color:var(--ink-2);font-size:18px;margin:16px 0 0}
+.msg form{flex:1 1 480px;min-width:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.msg .field{display:flex;flex-direction:column;gap:6px}
+.msg .full{grid-column:1/-1}
+.msg label{font-weight:600;font-size:15px}
+.msg label .opt{font-weight:400;color:var(--faint)}
+.msg input,.msg select,.msg textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #C9D0DA;border-radius:10px;padding:12px 14px;width:100%}
+.msg textarea{min-height:130px;resize:vertical}
+.msg input:focus,.msg select:focus,.msg textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.msg button{font:inherit;border:0;cursor:pointer;justify-self:start}
+.msg button[disabled]{opacity:.6;cursor:wait}
+.msg .note{margin:0;font-size:14px;color:var(--faint)}
+.msg .status{margin:0;font-size:16px}
+.msg .status.err{color:#A12A2A}
+.msg .done{flex:1 1 480px}
+.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.cta .alt{color:#C9D3E0;font-size:16px}
+@media (max-width:700px){.msg form{grid-template-columns:1fr}}
+
 @media (max-width:700px){
   h1{font-size:40px} h2{font-size:32px}
-  .section{padding:64px 0 16px}
+  .section{padding:56px 0}
   .hero .wrap{padding-top:56px;padding-bottom:56px;gap:40px}
   .navlinks{gap:16px}
   .navlinks .hide-sm{display:none}
   .term{font-size:11.5px;padding:22px 18px;white-space:nowrap;overflow-x:auto}
   .term .screen{min-height:270px}
   .g2{grid-template-columns:1fr}
-  .cta{margin-top:64px}
 }
 </style>
 </head>
@@ -180,7 +204,7 @@ footer p{margin:0} footer a{color:#C9D3E0}
 <div class="navlinks">
 <a href="#services">Services</a>
 <a href="#how" class="hide-sm">How it works</a>
-<a href="#pricing">Pricing</a>
+<a href="#pricing">Plans</a>
 <a href="#about" class="hide-sm">About</a>
 <a href="#faq" class="hide-sm">FAQ</a>
 <a class="btn btn-primary" href="https://calendly.com/chippewa/intro-call" target="_blank" rel="noopener">Book an intro call</a>
@@ -198,7 +222,7 @@ footer p{margin:0} footer a{color:#C9D3E0}
 <h1>Get more done with the IT team you already have.</h1>
 <p class="lead">Senior help with Apple device management, security, automation and AI, so your team spends less time on repetitive work and more time on what moves the business forward.</p>
 <div class="cta-row">
-<a class="btn btn-primary" href="https://calendly.com/chippewa/intro-call" target="_blank" rel="noopener">Book a free 30-minute call</a>
+<a class="btn btn-primary" href="#message">Ask a quick question</a>
 <a class="btn btn-ghost" href="#services">See how I can help</a>
 </div>
 <p class="reassure">I work behind the scenes with your IT team, never as a replacement for it · Monthly plans or one-off projects</p>
@@ -236,7 +260,7 @@ footer p{margin:0} footer a{color:#C9D3E0}
 </section>
 
 <!-- Services -->
-<section id="services" class="section">
+<section id="services" class="section band">
 <div class="wrap">
 <p class="eyebrow">Services</p>
 <h2>Four ways I help IT teams move faster.</h2>
@@ -314,7 +338,7 @@ footer p{margin:0} footer a{color:#C9D3E0}
 </section>
 
 <!-- How it works -->
-<section id="how" class="section">
+<section id="how" class="section band">
 <div class="wrap">
 <p class="eyebrow">How it works</p>
 <h2>From first call to finished work.</h2>
@@ -329,45 +353,43 @@ footer p{margin:0} footer a{color:#C9D3E0}
 <!-- Pricing -->
 <section id="pricing" class="section">
 <div class="wrap">
-<p class="eyebrow">Pricing</p>
-<h2>Monthly plans or fixed-price projects.</h2>
-<p class="lead">Plan hours cover any of the four services, so you can shift from device management to automation or AI as your needs change.</p>
+<p class="eyebrow">Plans</p>
+<h2>Plans that fit your team.</h2>
+<p class="lead">Every IT team is a little different, so I shape each plan around your fleet, your tools and what you'd like to get done. Plan hours cover any of the four services, so you can shift from device management to automation or AI as your needs change.</p>
 <div class="grid g3" style="margin-top:44px">
 <div class="card plan">
 <p class="name">Essentials</p>
-<p class="price">$2,025<span>/month</span></p>
-<p class="hours">15 hours per month · $135/hr</p>
-<p class="fit">For teams up to about 250 devices that need a reliable senior expert alongside their help desk.</p>
+<p class="hours">A steady extra hand each month</p>
+<p class="fit">For teams up to about 250 devices that need a reliable senior expert alongside their help desk, for patching, scripting, packaging and the projects that keep slipping down the list.</p>
 </div>
 <div class="card plan pop">
 <p class="name">Growth</p>
-<p class="price">$3,250<span>/month</span></p>
-<p class="hours">25 hours per month · $130/hr</p>
+<p class="hours">More hours for a full roadmap</p>
 <p class="fit">For teams of 250–500 devices, with room for automation and integration work each month.</p>
 </div>
 <div class="card plan">
 <p class="name">Embedded</p>
-<p class="price">$5,000<span>/month</span></p>
-<p class="hours">40 hours per month · $125/hr</p>
+<p class="hours">A senior engineer on your team</p>
 <p class="fit">For larger IT teams that want ongoing senior engineering: automation, security, AI and escalations.</p>
 </div>
 </div>
-<p class="fine">Every plan includes a monthly report on work done, hours used and recommendations · Billed monthly in advance · Extra hours $150/hr · Three-month minimum, then month-to-month with 30 days' notice</p>
+<p class="fine">Every plan includes a monthly report on work done, hours used and recommendations, written updates as we go, and documentation your team keeps. The more time you plan with me each month, the better the rate.</p>
 
 <div class="projects">
-<div class="prow"><h3>Health Check &amp; Roadmap</h3><p>A review of your Apple management, security and automation against today's best practices, with a written report and a prioritized roadmap of what to do next.</p><span class="from">from $1,500</span></div>
-<div class="prow"><h3>Security Baseline</h3><p>Hardening, update enforcement and compliance reporting for audits or cyber insurance.</p><span class="from">from $3,000</span></div>
-<div class="prow"><h3>Automation Project</h3><p>One high-impact workflow automated end to end, such as onboarding, offboarding or reporting.</p><span class="from">from $3,000</span></div>
-<div class="prow"><h3>Jamf Build or Rebuild</h3><p>A new Jamf Pro setup, or an existing one restructured, fully documented for your team.</p><span class="from">from $4,000</span></div>
-<div class="prow"><h3>AI Integration Pilot</h3><p>A secure AI connection to one of your systems, tested with your team on real questions.</p><span class="from">from $5,000</span></div>
-<div class="prow"><h3>Migration</h3><p>A planned move between platforms or workflows, such as a new device management or identity setup.</p><span class="from">from $5,000</span></div>
+<div class="prow"><h3>Health Check &amp; Roadmap</h3><p>A review of your Apple management, security and automation against today's best practices, with a written report and a prioritized roadmap of what to do next.</p></div>
+<div class="prow"><h3>Security Baseline</h3><p>Hardening, update enforcement and compliance reporting for audits or cyber insurance.</p></div>
+<div class="prow"><h3>Automation Project</h3><p>One high-impact workflow automated end to end, such as onboarding, offboarding or reporting.</p></div>
+<div class="prow"><h3>Jamf Build or Rebuild</h3><p>A new Jamf Pro setup, or an existing one restructured, fully documented for your team.</p></div>
+<div class="prow"><h3>AI Integration Pilot</h3><p>A secure AI connection to one of your systems, tested with your team on real questions.</p></div>
+<div class="prow"><h3>Migration</h3><p>A planned move between platforms or workflows, such as a new device management or identity setup.</p></div>
 </div>
-<p class="fine">Not sure where to start? The Health Check &amp; Roadmap is a low-commitment first step, and the intro call is always free.</p>
+<p class="fine">Every plan and project starts with a free 30-minute intro call. We'll talk through where things stand, and then you'll get a written proposal with a fixed price or a monthly plan, so you know exactly what it costs before anything starts. Not sure where to start? The Health Check &amp; Roadmap is a low-commitment first step.</p>
+<div style="margin-top:24px"><a class="btn btn-primary" href="https://calendly.com/chippewa/intro-call" target="_blank" rel="noopener">Book a free intro call</a></div>
 </div>
 </section>
 
 <!-- Why -->
-<section id="why" class="section">
+<section id="why" class="section band">
 <div class="wrap">
 <p class="eyebrow">Why Chippewa</p>
 <h2>What clients value most.</h2>
@@ -389,15 +411,18 @@ footer p{margin:0} footer a{color:#C9D3E0}
 <div class="copy">
 <p class="eyebrow">About</p>
 <h2>Hi, I'm Tyler.</h2>
-<p>I spent nearly five years at Jamf, first in technical support and later as a software engineer in test. Support taught me how to solve problems I didn't understand at first. Engineering taught me to automate anything I'd otherwise do twice.</p>
+<p>Thanks for stopping by! I'd love to get to know your team and see whether working together could be a good fit.</p>
+<p>I spent nearly five years at Jamf, first in technical support and later as a software engineer in test. Support taught me empathy: behind every ticket is a person who just wants to get their work done, and the best fix starts with really listening. It also taught me how to solve problems I didn't understand at first. Engineering taught me to automate anything I'd otherwise do twice, and to test changes carefully before they reach your users.</p>
 <p>Today I bring both to IT teams through Chippewa: keeping Apple fleets secure and well run, connecting the tools teams depend on, and helping them put AI to work in ways that are practical and safe.</p>
+<p>My Christian faith is the foundation of this business and how I work with people. It's why I aim to truly serve my clients, communicate clearly and honestly, and care about your team and your users as much as the technology. I hope every team I work with comes away better off for it.</p>
+<p>I'd love to hear what you're working on. <a href="https://calendly.com/chippewa/intro-call" target="_blank" rel="noopener">Book a free intro call</a> or <a href="mailto:tyler@chippewa.io">send me an email</a>, and let's see how I can help.</p>
 <p><a href="https://www.linkedin.com/in/tylercohoon/" target="_blank" rel="noopener">Connect with me on LinkedIn</a></p>
 </div>
 </div>
 </section>
 
 <!-- How we work -->
-<section id="working" class="section">
+<section id="working" class="section band">
 <div class="wrap">
 <p class="eyebrow">Working together</p>
 <h2>Clear, predictable and documented.</h2>
@@ -424,6 +449,44 @@ footer p{margin:0} footer a{color:#C9D3E0}
 </div>
 </section>
 
+<!-- Message form -->
+<section id="message" class="section band">
+<div class="wrap msg">
+<div class="intro">
+<p class="eyebrow">Send a message</p>
+<h2>Not ready for a call yet?</h2>
+<p>No problem. Tell me a little about your team and what's on your mind, and I'll write back personally, usually within one business day.</p>
+<p class="muted" style="font-size:16px">No sales pitch and no mailing list. Just a real answer to your question.</p>
+</div>
+<form id="message-form" name="message" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company-website">
+<input type="hidden" name="subject" value="New message from chippewa.io">
+<p class="hp" aria-hidden="true"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
+<div class="field"><label for="m-name">Your name</label><input id="m-name" name="name" type="text" autocomplete="name" maxlength="100" required></div>
+<div class="field"><label for="m-email">Work email</label><input id="m-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+<div class="field"><label for="m-company">Company <span class="opt">(optional)</span></label><input id="m-company" name="company" type="text" autocomplete="organization" maxlength="150"></div>
+<div class="field"><label for="m-devices">Number of devices <span class="opt">(optional)</span></label>
+<select id="m-devices" name="devices">
+<option value="">Choose one</option>
+<option>Fewer than 50</option>
+<option>50 to 250</option>
+<option>250 to 500</option>
+<option>More than 500</option>
+<option>Not sure yet</option>
+</select></div>
+<div class="field full"><label for="m-help">What would you like help with?</label><textarea id="m-help" name="message" maxlength="5000" required placeholder="A project you're planning, a question about Jamf or macOS, or just what's been taking up your team's time."></textarea></div>
+<div class="full" style="display:flex;flex-direction:column;gap:12px">
+<button class="btn btn-primary" type="submit">Send message</button>
+<p class="note">I'll only use your details to reply to you. You'll get a quick email confirming your message came through.</p>
+<p class="status" id="message-status" role="status" aria-live="polite"></p>
+</div>
+</form>
+<div class="done" id="message-done" hidden tabindex="-1">
+<h3>Thanks, your message is on its way.</h3>
+<p class="muted" style="margin:10px 0 0;font-size:17px">I'll write back personally, usually within one business day. A confirmation email should reach your inbox in the next few minutes. If you don't see it, it's worth checking your spam folder.</p>
+</div>
+</div>
+</section>
+
 </main>
 
 <!-- CTA -->
@@ -435,6 +498,7 @@ footer p{margin:0} footer a{color:#C9D3E0}
 </div>
 <div class="actions">
 <a class="btn btn-light" href="https://calendly.com/chippewa/intro-call" target="_blank" rel="noopener">Book an intro call</a>
+<a class="alt" href="#message">Not ready for a call? Send a message</a>
 <a class="mail" href="mailto:tyler@chippewa.io">tyler@chippewa.io</a>
 </div>
 </div>
@@ -550,6 +614,34 @@ footer p{margin:0} footer a{color:#C9D3E0}
       }
     }
   })();
+})();
+</script>
+<script>
+/* Message form: send in the background and show a thank-you in place.
+   Without JavaScript the form still posts normally and lands on /thanks. */
+(function () {
+  var form = document.getElementById('message-form');
+  if (!form || !window.fetch) return;
+  var status = document.getElementById('message-status');
+  var done = document.getElementById('message-done');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true; btn.textContent = 'Sending...';
+    status.className = 'status'; status.textContent = '';
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(new FormData(form)).toString()
+    }).then(function (res) {
+      if (!res.ok) throw new Error(res.status);
+      form.hidden = true; done.hidden = false; done.focus();
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = 'Send message';
+      status.className = 'status err';
+      status.textContent = "Sorry, that didn't go through. Please try again, or email me at tyler@chippewa.io.";
+    });
+  });
 })();
 </script>
 </body>
